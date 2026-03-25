@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Appointment Booking Form</title>
+
+<script src="script.js"></script>
+</head>
+<body>
+<h1>Appointment Booking Form</h1>
+
+<form onsubmit="return printSummary()">
+<label for="patientName">Patient Name:</label>
+<input type="text" id="patientName" name="patientName" required>
+<br>
+
+<label for="IDNumber">ID #:</label>
+<input type="text" id="IDNumber" name="IDNumber" required>
+<br>
+
+<label for="service">Service:</label>
+<select name="service" id="service">
+<option value="Dental">Dental Check-up (PHP 850)</option>
+<option value="Eye">Eye Check-up (PHP 900)</option>
+<option value="Physical">Physical Exam (PHP 800)</option>
+</select>
+<br>
+
+<label for="sessions">Sessions (Max of 3):</label>
+<input type="number" id="sessions" name="sessions" min="1" max="3" required>
+<br>
+
+<label for="type">Customer Type:</label>
+<select name="type" id="type">
+<option value="Regular">Regular</option>
+<option value="PWD/Senior">PWD/Senior</option>
+</select>
+<br>
+
+<input type="submit" value="Book Appointment">
+
+</form>
+
+
+<h1>Appointment Summary</h1>
+
+<p id="summary"></p>
+
+
+</body>
+</html>
